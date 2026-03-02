@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+    <header id="top" class="header">
+        <h1><i class="fa-solid fa-list-check"></i>TO-DO TASKS</h1>
+    </header>
+
+    <main id="middle" class="main">
+        <article id="categories" class="category">
+
+            <span id="allTasks" class="span"><i class="fa-solid fa-list-check"></i>ALL TASKS</span>
+             <span id="default"class="span"><i class="fa-solid fa-inbox"></i>DEFAULT</span>
+             <span id="personal" class="span"><i class="fa-solid fa-user"></i>PERSONAL</span>
+             <span id="shopping"class="span" ><i class="fa-solid fa-cart-shopping"></i>SHOPPING</span>
+             <span id="wishList" class="span"><i class="fa-solid fa-star"></i>WISHLIST</span>
+             <span id="work" class="span"><i class="fa-solid fa-briefcase"></i> WORK</span>
+             <span id="finished" class="span"><i class="fa-solid fa-circle-check"></i>FINISHED</span>
+
+        </article>
+        <section id="mid-section" class="main-section">
+            <ul id="elements_ul">
+                <li><h3 id="h3">MY TASKS</h3></li>
+                
+ 
+            </ul>
+           
+        </section>
+    </main>
+
+    <footer id="bottom" class="footer">
+        <form >
+           
+            <input id="input" type="text" placeholder="Enter a task" value="give a tsk..." name="task">
+             <button type="submit" id="button">Add</button>
+
+        </form>
+    </footer>
+
+</body>
+</html>
